@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1727472768 source:c:\users\pcmaster\desktop\final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdbool.h>
+	<ctype.h>
+	"Estructuras_y_Funciones.h"
+
+1727473039 c:\users\pcmaster\desktop\final\estructuras_y_funciones.h
+
